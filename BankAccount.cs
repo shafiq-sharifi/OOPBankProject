@@ -3,8 +3,9 @@ public class BankAccount
     public string Owner { get; set; } = "";
     public decimal Balance { get; set; }
 
-    public void ShowBalance()
+    // Virtual gör att subklasser kan ändra metodens beteende.
+    public virtual void ShowBalance()
     {
-        Console.WriteLine($"{Owner}: {Balance} kr");
+        Console.WriteLine($"Bankkonto: {Owner}, {Balance} kr");
     }
 }
