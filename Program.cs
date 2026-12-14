@@ -1,6 +1,16 @@
-﻿BankAccount account = new BankAccount();
+﻿// Skapar objekt från konkreta subklasser.
+BankAccount savings = new SavingsAccount
+{
+    Owner = "Shafiq",
+    Balance = 10000
+};
 
-account.Owner = "Shafiq";
-account.Balance = 5000;
+BankAccount checking = new CheckingAccount
+{
+    Owner = "Shafiq",
+    Balance = 7500
+};
 
-account.ShowBalance();
+// Anropar de implementerade metoderna.
+savings.ShowBalance();
+checking.ShowBalance();

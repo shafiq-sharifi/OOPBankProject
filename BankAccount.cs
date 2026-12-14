@@ -1,10 +1,8 @@
-public class BankAccount
+public abstract class BankAccount
 {
     public string Owner { get; set; } = "";
     public decimal Balance { get; set; }
 
-    public void ShowBalance()
-    {
-        Console.WriteLine($"{Owner}: {Balance} kr");
-    }
+    // Abstrakt metod som subklasser måste implementera.
+    public abstract void ShowBalance();
 }
